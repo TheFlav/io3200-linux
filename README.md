@@ -69,6 +69,8 @@ lands on. Watching an 8051 CPU: [docs/sniff-8051.md](docs/sniff-8051.md).
 | `docs/devlog/` | dated notes per session |
 | `CLAUDE.md` | instructions for an AI assistant picking this up |
 
-## Legal note
+## License
+MIT, see [LICENSE](LICENSE).
+
 This repo holds only our own code and notes; none of Link Instruments' software is included.
 Not affiliated with Link Instruments.
