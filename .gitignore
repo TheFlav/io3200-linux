@@ -1,0 +1,8 @@
+vendor/
+*.exe
+*.EXE
+*.dll
+*.sys
+*.chm
+*.pdf
+__pycache__/
